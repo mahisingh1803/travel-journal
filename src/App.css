@@ -1,0 +1,65 @@
+html,body{
+    margin: 0;
+    font-family:Arial, Helvetica, sans-serif ;
+}
+header{
+    background-color: #f55a5a;
+    display: flex;
+    justify-content: center;
+    color: white;
+    height: 55px;
+    align-items: center;
+}
+.journal-entry{
+    display:flex;
+    align-items: center;
+    margin: 0 auto;
+    width: 600px;
+    padding-top: 45px;
+}
+header >img{
+    width: 24px;
+    margin-right: 7px;
+}
+header >h1{
+    font-size: 0.9rem;
+    font-weight: 500;
+    font-family: inter;
+}
+.place{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    }
+.body-content h2:first-of-type {
+    margin-top: 10px;
+}
+.location {
+    position: relative;
+    top: 5px;
+}
+article.journal-entry{
+display: flex;
+}
+.main-image-container{
+    width: 125px;
+    height: 168px;
+    overflow: hidden;
+    border-radius: 5px;
+    flex-shrink: 0;
+}
+.main-image{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.body-content{
+    padding-left: 12px;
+}
+.marker-img{
+    width: 0.65rem;
+}
+.addresse{
+    color: black;
+    padding-left: 12px;
+    font-size: 14px;
+}
