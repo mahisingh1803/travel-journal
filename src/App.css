@@ -39,6 +39,7 @@ header >h1{
 }
 article.journal-entry{
 display: flex;
+
 }
 .main-image-container{
     width: 125px;
@@ -53,10 +54,11 @@ display: flex;
     object-fit: cover;
 }
 .body-content{
-    padding-left: 12px;
+    padding-left: 20px;
 }
 .marker-img{
     width: 0.65rem;
+    padding-right: 5px;
 }
 .addresse{
     color: black;
