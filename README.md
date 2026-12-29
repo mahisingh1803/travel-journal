@@ -1,21 +1,32 @@
-<<<<<<< HEAD
-# React + Vite
+Travel Journal
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+About the Project:
+A simple Travel Journal built using React. It displays different travel destinations along with their images, country names, travel dates, descriptions, and Google Maps links.
 
-Currently, two official plugins are available:
+Features:
+Displays multiple travel destinations.
+Reusable React components.
+Dynamic rendering using the JavaScript map() method.
+Passes data between components using props.
+Displays destination images and Google Maps links.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Technologies Used:
+React.js
+JavaScript
+HTML
+CSS
+Vite
 
-## React Compiler
+Project Structure:
+App.jsx – Main application component.
+Header.jsx – Displays the header.
+Entry.jsx – Displays individual travel entries.
+data.js – Stores travel destination information.
+App.css – Contains application styling.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# travel-journal
-A mini project made using React
->>>>>>> b831e1e7aa3e4af3976eec096283d4b32c9a0134
+What I Learned:
+Creating reusable React components.
+Passing props between components.
+Using the spread operator to pass object properties.
+Rendering lists dynamically using map().
+Organizing a React project into multiple files.
