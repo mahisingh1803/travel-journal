@@ -1,4 +1,4 @@
-Travel Journal
+My First React Project - Travel Journal🌍
 
 About the Project:
 A simple Travel Journal built using React. It displays different travel destinations along with their images, country names, travel dates, descriptions, and Google Maps links.
